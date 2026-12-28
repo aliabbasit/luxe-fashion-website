@@ -1,178 +1,388 @@
-*{
-    margin: 0px;
-    padding: 0px;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
     text-decoration: none;
     font-family: "Plus Jakarta Sans", sans-serif;
     color: black;
 }
-body{
+
+body {
     background: linear-gradient(to right, #fdf4eb, #fefcfb);
+    overflow-x: hidden;
 }
-#navbar{
+
+/* NAVBAR */
+
+#navbar {
     position: relative;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 20px;
-    padding: 12px 20px;
+    gap: 30px;
+    padding: 18px 25px;
     background-color: white;
+    min-height: 65px;
 }
 
-#logo{
+#logo {
     position: absolute;
-    left: 20px;
-    font-size: 20px;
+    left: 25px;
+    font-size: 22px;
     color: rgb(255, 119, 0);
 }
-#icon{
+
+#icon {
     position: absolute;
-    right: 20px;
+    right: 25px;
     display: flex;
     align-items: center;
     gap: 20px;
-    
-}
-.NavImg{
-    height: 15px;
-}
-#bodyLeft{
-    margin-left: 10px;
-    margin-top: 25px;
-    width: 80vh;
-}
-#bodyRight{
-    margin-right: 60px;
-    width: 80vh;
 }
 
-#collectionbtn{
+.NavImg {
+    height: 17px;
+    width: 17px;
+    object-fit: contain;
+}
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 50px 5%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* LEFT SECTION */
+
+#bodyLeft {
+    flex: 1;
+    min-width: 0;
+}
+
+#collectionbtn {
     color: #9c4a2d;
     background-color: #fae5ca;
-    border:1px solid #eed5b8;
-    height: 40px;
+    border: 1px solid #eed5b8;
+    min-height: 40px;
     border-radius: 20px;
-    padding: 10px;
-    padding-left: 20px;
-    padding-right: 20px;
+    padding: 10px 20px;
     font-weight: bold;
 }
 
-#mainH{
+#mainH {
     margin-top: 20px;
-    font-family: "Plus Jakarta Sans", sans-serif;
     font-weight: 700;
-    font-size: 80px;
+    font-size: clamp(38px, 5.5vw, 75px);
     line-height: 1.1;
     letter-spacing: -0.02em;
     color: #292929;
     margin-bottom: 20px;
 }
 
-#MParag{
-  font-family: "Inter", "Plus Jakarta Sans", sans-serif;
+#MParag {
     font-size: 16px;
-    font-weight: 400;
     line-height: 1.6;
     color: #444343;
     max-width: 460px;
-    margin-top: 16px;   
+    margin-top: 16px;
     padding-bottom: 30px;
 }
 
-#ShopN{
-    color: #FFFFFF;
-    background-color: #FF7034;
-    box-shadow: 0 10px 20px -4px rgba(255, 112, 52, 0.5);
-    border:1px solid #eed5b8;
-    height: 40px;
-    border-radius: 20px;
-    padding: 10px;
-    padding-left: 20px;
-    padding-right: 20px;
+#ShopN,
+#VeiwL {
+    display: inline-block;
+    border-radius: 25px;
+    padding: 12px 20px;
     font-weight: bold;
-}
-#VeiwL{
-    color: #2B303A;
-    background-color: #FFFFFF;
-    border:2px solid #f4c9ab;
-    height: 40px;
-    border-radius: 20px;
-    padding: 10px;
-    padding-left: 20px;
-    padding-right: 20px;
+    margin-bottom: 10px;
 }
 
-#bodyRight{
-    display: flex;
-    position: absolute;
-    right: 20px;
-    top: 150px;
+#ShopN {
+    color: white;
+    background-color: #FF7034;
+    box-shadow: 0 10px 20px -4px rgba(255, 112, 52, 0.5);
+    border: 1px solid #eed5b8;
 }
-#mainImg{
-    height: 400px;
-    width: 300px;
-    border: 10px solid white;
-    outline: 2px solid #f4c9ab;
-    border-radius: 16px;
+
+#VeiwL {
+    color: #2B303A;
+    background-color: white;
+    border: 2px solid #f4c9ab;
 }
-#topImg{
-    position: absolute;
-    display: flex;
-    top: -60px;
-    left: -80px;
-    height: 200px;
-    width: 150px;
-    border: 10px solid white;
-    outline: 2px solid #f4c9ab;
-    border-radius: 16px;
-}
-#bottomImg{
-    position: absolute;
-    display: flex;
-    right: 20px;
-    bottom: -20px;
-    height: 200px;
-    width: 150px;
-    border: 10px solid white;
-    outline: 2px solid  #f4c9ab;
-    border-radius: 16px;
-}
-#shortL{
+
+#shortL {
     margin-top: 40px;
-    font-size: 15px;
+    font-size: 14px;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 10px;
 }
 
-#tagf
-{
+/* RIGHT SECTION */
+
+#bodyRight {
+    position: relative;
+    flex: 1;
+    max-width: 500px;
+    min-width: 0;
+    height: 460px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#mainImg {
+    height: 400px;
+    width: 300px;
+    max-width: 75%;
+    object-fit: cover;
+    border: 10px solid white;
+    outline: 2px solid #f4c9ab;
+    border-radius: 16px;
+}
+
+#topImg {
     position: absolute;
-    top: 140px;
-    left: -100px;
-    height: 30px;
-    padding: 5px;
+    top: 0;
+    left: 0;
+    height: 200px;
+    width: 150px;
+    object-fit: cover;
+    border: 10px solid white;
+    outline: 2px solid #f4c9ab;
+    border-radius: 16px;
+}
+
+#bottomImg {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    height: 200px;
+    width: 150px;
+    object-fit: cover;
+    border: 10px solid white;
+    outline: 2px solid #f4c9ab;
+    border-radius: 16px;
+}
+
+/* IMAGE TAGS */
+
+#tagf {
+    position: absolute;
+    top: 170px;
+    left: -15px;
+    padding: 8px 20px;
     border: none;
     border-radius: 30px;
-    padding-left: 20px;
-    padding-right: 20px;
-    color: white;
-   box-shadow: 0 10px 20px -4px rgba(255, 112, 52, 0.5);
-    background: linear-gradient(90deg, #FF8533, #FFA93A);;
-}
-#tagoff
-{
-    position: absolute;
-    bottom: 2px;
-    left: 10px;
-    height: 40px;
-    padding: 5px;
-    border: none;
-    border-radius: 10px;
-    padding-left: 20px;
-    padding-right: 20px;
     color: white;
     box-shadow: 0 10px 20px -4px rgba(255, 112, 52, 0.5);
     background: linear-gradient(90deg, #FF8533, #FFA93A);
+}
+
+#tagoff {
+    position: absolute;
+    bottom: 20px;
+    left: 100px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 10px 20px -4px rgba(255, 112, 52, 0.5);
+    background: linear-gradient(90deg, #FF8533, #FFA93A);
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    #navbar {
+        gap: 15px;
+    }
+
+    #logo {
+        font-size: 18px;
+        left: 15px;
+    }
+
+    #icon {
+        right: 15px;
+        gap: 12px;
+    }
+
+    .hero {
+        gap: 20px;
+        padding: 40px 3%;
+    }
+
+    #mainH {
+        font-size: 45px;
+    }
+
+    #bodyRight {
+        transform: scale(0.85);
+        transform-origin: center;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 65px 15px 15px;
+    }
+
+    #logo {
+        top: 15px;
+        left: 15px;
+        font-size: 22px;
+    }
+
+    #icon {
+        top: 17px;
+        right: 15px;
+        gap: 12px;
+    }
+
+    .NavImg {
+        width: 16px;
+        height: 16px;
+    }
+
+    #navbar > a {
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 35px 20px;
+        gap: 35px;
+    }
+
+    #bodyLeft {
+        width: 100%;
+    }
+
+    #collectionbtn {
+        font-size: 12px;
+    }
+
+    #mainH {
+        font-size: clamp(38px, 10vw, 48px);
+        line-height: 1.15;
+        margin-top: 18px;
+    }
+
+    #MParag {
+        font-size: 14px;
+        padding-bottom: 25px;
+    }
+
+    #ShopN,
+    #VeiwL {
+        font-size: 13px;
+        padding: 11px 15px;
+    }
+
+    #shortL {
+        margin-top: 25px;
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    #shortL svg {
+        width: 13px;
+        height: 13px;
+    }
+
+    #bodyRight {
+        width: 100%;
+        max-width: 100%;
+        height: 390px;
+        flex: none;
+        transform: none;
+    }
+
+    #mainImg {
+        width: 230px;
+        height: 320px;
+        max-width: 70%;
+    }
+
+    #topImg {
+        width: 115px;
+        height: 145px;
+        top: 0;
+        left: 0;
+    }
+
+    #bottomImg {
+        width: 115px;
+        height: 145px;
+        right: 0;
+        bottom: 0;
+    }
+
+    #tagf {
+        top: 120px;
+        left: 0;
+        font-size: 11px;
+        padding: 7px 12px;
+    }
+
+    #tagoff {
+        bottom: 5px;
+        left: 5px;
+        font-size: 11px;
+        padding: 8px 12px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    #navbar {
+        gap: 9px;
+    }
+
+    #navbar > a {
+        font-size: 11px;
+    }
+
+    #icon {
+        gap: 8px;
+    }
+
+    #mainH {
+        font-size: 36px;
+    }
+
+    #bodyRight {
+        height: 330px;
+    }
+
+    #mainImg {
+        height: 280px;
+        width: 200px;
+    }
+
+    #topImg,
+    #bottomImg {
+        width: 95px;
+        height: 125px;
+    }
 }
